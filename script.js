@@ -74,3 +74,20 @@ function getBirthDate(userBirth) {
 }
 
 console.log(getBirthDate('july 10, 2005'));
+
+
+
+const head = document.querySelectorAll('.head')
+
+// head[2].innerHTML = " changed"
+
+
+// console.log(head.childNodes[0].nodeType);
+
+
+const para = document.querySelector(".para")
+
+console.log(para.childNodes[0].nodeType)
+
+
+const ul = document.querySelector('')
